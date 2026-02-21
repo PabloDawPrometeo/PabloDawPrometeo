@@ -1,16 +1,18 @@
-## Hi there 👋
+# ¡Hola! Pablo Rodriguez 🚀
 
-<!--
-**PabloDawPrometeo/PabloDawPrometeo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**FP DAW Prometeo (2026-28)**  
+**Full-Stack React + Azure Certified**
 
-Here are some ideas to get you started:
+## 🎯 Meta: Trabajo remoto Full-Stack antes Junio 2028
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**📱 Tech Stack Año 1:** HTML/CSS/JS/React  
+**☁️ Tech Stack Año 2:** Node.js/Next.js/Azure  
+
+**💼 Plan:**
+- Mes 3: Primer freelance Upwork
+- Mes 12: Azure AZ-900 
+- Mes 24: 8 proyectos + AZ-204 + empleo
+
+---
+👋 **¡Sígueme en mi viaje DAW!**  
+📧 pablo8madrid@gmail.com | 📍 Madrid, ESP
